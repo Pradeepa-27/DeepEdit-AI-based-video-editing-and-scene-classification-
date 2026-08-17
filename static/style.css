@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0a0f1f;
+    color: white;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-panel {
+    width: 35%;
+    padding: 40px;
+    background: #0d1328;
+}
+
+.right-panel {
+    width: 65%;
+    padding: 40px;
+    background: #0a0f1f;
+}
+
+h1 span {
+    color: #a855f7;
+}
+
+.sub {
+    opacity: 0.8;
+}
+
+.upload-box {
+    border: 2px dashed #a855f7;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.upload-icon {
+    font-size: 40px;
+    color: #a855f7;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(to right, #2563eb, #9333ea);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card {
+    background: #101b3d;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.scene-box, .suggest {
+    background: #0d1328;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 12px;
+}
+
+.suggest {
+    width: 100%;
+    text-align: left;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 15px;
+}

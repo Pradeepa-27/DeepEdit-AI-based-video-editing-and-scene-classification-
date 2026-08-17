@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepEdit AI - Edited Output</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+        <h1>
+            <i class="fa-solid fa-clapperboard"></i>
+            DeepEdit <span>AI</span>
+        </h1>
+
+        <p class="sub">Edit Applied Successfully</p>
+
+        <div class="upload-box">
+            <i class="fa-solid fa-check upload-icon"></i>
+            <h3>Edit Completed</h3>
+            <p>Video edited successfully</p>
+        </div>
+
+        <a href="/suggestions">
+            <button type="button">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Suggestions
+            </button>
+        </a>
+    </div>
+
+    <div class="right-panel">
+        <h2>
+            <i class="fa-solid fa-chart-line"></i>
+            Edited Output
+        </h2>
+
+        <div class="card">
+            <h3>Applied Edit: {{ edit_name }}</h3>
+
+            <video width="700" controls>
+                <source src="/{{ video_file }}" type="video/mp4">
+            </video>
+
+            <br><br>
+
+            <a href="/{{ video_file }}" download>
+                <button type="button">
+                    <i class="fa-solid fa-download"></i>
+                    Download Edited Video
+                </button>
+            </a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

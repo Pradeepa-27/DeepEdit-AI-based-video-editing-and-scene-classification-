@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepEdit AI - Upload</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+        <h1>
+            <i class="fa-solid fa-clapperboard"></i>
+            DeepEdit <span>AI</span>
+        </h1>
+
+        <p class="sub">AI Powered Video Analyzer</p>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <div class="upload-box">
+                <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                <h3>Upload Video</h3>
+                <p>Select MP4 / AVI / MOV</p>
+
+                <input type="file" name="video" accept="video/*" required>
+            </div>
+
+            <button type="submit">
+                <i class="fa-solid fa-rocket"></i>
+                Upload & Analyze
+            </button>
+
+        </form>
+    </div>
+
+    <div class="right-panel">
+        <h2>
+            <i class="fa-solid fa-chart-line"></i>
+            Analysis Results
+        </h2>
+
+        <div class="card">
+            <h3>🎬 Detected Scenes</h3>
+            <div class="scene-box">Upload video to detect scenes</div>
+        </div>
+
+        <div class="card">
+            <h3>📖 Generated Story</h3>
+            <p>Upload video to generate story.</p>
+        </div>
+
+        <div class="card">
+            <h3>✂️ Edit Suggestions</h3>
+            <div class="suggest">Upload video to get suggestions</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
